@@ -3549,7 +3549,7 @@
     "Province_414",
     "Province_444"
    ],
-   "displayName": "Far Harad",
+   "displayName": "Mahud",
    "bldLevel": {
     "exotic_animal_pen": 1,
     "barracks": 1
@@ -3741,7 +3741,7 @@
    "upg": null,
    "buildQueue": [],
    "raid": null,
-   "displayName": "EastFold"
+   "displayName": "Goy Slop Town"
   },
   {
    "id": "Province_13",
@@ -7137,7 +7137,7 @@
     "Province_438",
     "Province_72"
    ],
-   "displayName": "Akah Hills",
+   "displayName": "Akha Hills",
    "bldLevel": {
     "copper_mine": 4
    },
@@ -7177,7 +7177,7 @@
     "Province_346",
     "Province_376"
    ],
-   "displayName": "Helms Deep",
+   "displayName": "Helms Jizz",
    "bldLevel": {
     "gem_mine": 2,
     "barracks": 2
@@ -7489,7 +7489,7 @@
    ],
    "displayName": "goblin town",
    "bldLevel": {
-    "barracks": 2,
+    "barracks": 3,
     "iron_mine": 3
    },
    "cx": 1952.8220119263676,
@@ -7506,17 +7506,7 @@
     "iron_mine": "Goblins"
    },
    "upg": null,
-   "buildQueue": [
-    {
-     "key": "barracks",
-     "kind": "barracksUpgrade",
-     "toLevel": 3,
-     "payer": "Khazad-dum",
-     "cost": 3500,
-     "startedTurn": 9,
-     "startedDate": "Spring 1420"
-    }
-   ],
+   "buildQueue": [],
    "raid": null
   },
   {
@@ -8185,7 +8175,7 @@
     "Province_462",
     "Province_463"
    ],
-   "displayName": "far harad",
+   "displayName": "East Harad",
    "bldLevel": {
     "copper_mine": 1
    },
@@ -10818,7 +10808,7 @@
   {
    "name": "Host of Province_435",
    "faction": "Khazad-dum",
-   "men": 1000,
+   "men": 1060,
    "at": "Province_435",
    "order": null,
    "units": [
@@ -10829,7 +10819,8 @@
     "khazad_dum_mountain_travellers",
     "khazad_dum_longbeard_spearmen",
     "khazad_dum_longbeard_spearmen",
-    "khazad_dum_hunters_of_khazad_dum"
+    "khazad_dum_hunters_of_khazad_dum",
+    "khazad_dum_balin"
    ],
    "xp": [
     0,
@@ -10839,12 +10830,21 @@
     0,
     0,
     0,
+    0,
     0
    ],
-   "upkeep": 3187.5
+   "upkeep": 3937.5,
+   "_startCost": 6375
   }
  ],
  "log": [
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Barracks at Province_435 reaches Level 3 — units through Tier 3 are now recruitable.",
+   "kind": "",
+   "detail": null
+  },
   {
    "t": 11,
    "d": "Autumn · S.R. 1420 (T.A. 3020)",
