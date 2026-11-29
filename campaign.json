@@ -825,7 +825,7 @@
    ],
    "bldLevel": {
     "sheep_pen": 3,
-    "iron_mine": 2
+    "iron_mine": 3
    },
    "cx": 1817.5136413241178,
    "cy": 420.70261913423064,
@@ -842,15 +842,6 @@
    },
    "upg": null,
    "buildQueue": [
-    {
-     "key": "iron_mine",
-     "kind": "tradeUpgrade",
-     "toLevel": 3,
-     "payer": "Rhudaur",
-     "cost": 1750,
-     "startedTurn": 9,
-     "startedDate": "Spring 1420"
-    },
     {
      "key": "sheep_pen",
      "kind": "tradeUpgrade",
@@ -1809,7 +1800,7 @@
     "Province_461"
    ],
    "bldLevel": {
-    "grain_farm": 2
+    "grain_farm": 3
    },
    "cx": 1507.8895647935883,
    "cy": 329.7044711998412,
@@ -1823,17 +1814,7 @@
     "grain_farm": "Rhudaur"
    },
    "upg": null,
-   "buildQueue": [
-    {
-     "key": "grain_farm",
-     "kind": "tradeUpgrade",
-     "toLevel": 3,
-     "payer": "Rhudaur",
-     "cost": 1500,
-     "startedTurn": 7,
-     "startedDate": "Autumn 1419"
-    }
-   ],
+   "buildQueue": [],
    "raid": null
   },
   {
@@ -5151,7 +5132,7 @@
     "Province_72"
    ],
    "bldLevel": {
-    "iron_mine": 2
+    "iron_mine": 3
    },
    "cx": 1685.8185428374813,
    "cy": 398.9897207248538,
@@ -5165,17 +5146,7 @@
     "iron_mine": "Rhudaur"
    },
    "upg": null,
-   "buildQueue": [
-    {
-     "key": "iron_mine",
-     "kind": "tradeUpgrade",
-     "toLevel": 3,
-     "payer": "Rhudaur",
-     "cost": 1750,
-     "startedTurn": 7,
-     "startedDate": "Autumn 1419"
-    }
-   ],
+   "buildQueue": [],
    "raid": null
   },
   {
@@ -10514,6 +10485,27 @@
   }
  ],
  "log": [
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Grain Farm at Province_422 reaches Level 3 — it now yields 150 castas each season.",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Iron Mine at Province_447 reaches Level 3 — it now yields 175 castas each season.",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Iron Mine at Province_25 reaches Level 3 — it now yields 175 castas each season.",
+   "kind": "",
+   "detail": null
+  },
   {
    "t": 10,
    "d": "Summer · S.R. 1420 (T.A. 3020)",
