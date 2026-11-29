@@ -163,7 +163,7 @@
    "id": "Iron Hills",
    "name": "Iron Hills",
    "color": "#556B2F",
-   "treasury": 3946,
+   "treasury": 446,
    "capital": "Province_9",
    "zeal": 10
   },
@@ -7905,7 +7905,7 @@
    ],
    "bldLevel": {
     "grain_farm": 3,
-    "barracks": 2
+    "barracks": 3
    },
    "cx": 3240.94287109375,
    "cy": 514.9537760416666,
@@ -10524,6 +10524,20 @@
   }
  ],
  "log": [
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Barracks at Province_233 reaches Level 3 — units through Tier 3 are now recruitable.",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Iron Hills starts upgrading Barracks at Province_233 to Level 3 (3,500 castas)",
+   "kind": "",
+   "detail": null
+  },
   {
    "t": 10,
    "d": "Summer · S.R. 1420 (T.A. 3020)",
@@ -33601,7 +33615,7 @@
   "Umbar",
   "Woodland Realm"
  ],
- "active": 3,
+ "active": 20,
  "wars": [
   "Goblins|Gondor",
   "Gondor|Rhurrim",
