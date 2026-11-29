@@ -35,7 +35,7 @@
    "id": "Goblins",
    "name": "Goblins",
    "color": "#5B6B21",
-   "treasury": 2065,
+   "treasury": 9099965,
    "capital": null,
    "zeal": 10
   },
@@ -131,7 +131,7 @@
    "id": "Rachrohir",
    "name": "Rachrohir",
    "color": "#9B3A21",
-   "treasury": 3701,
+   "treasury": 96991,
    "capital": null,
    "zeal": 10
   },
@@ -281,7 +281,7 @@
    "id": "Drudain",
    "name": "Drudain",
    "color": "#71412F",
-   "treasury": 4252,
+   "treasury": 3252,
    "capital": null,
    "zeal": 10,
    "npc": true
@@ -308,7 +308,7 @@
    "id": "Harondor",
    "name": "Harondor",
    "color": "#52efa7",
-   "treasury": 7370,
+   "treasury": 6370,
    "capital": null,
    "zeal": 10,
    "npc": true
@@ -1757,7 +1757,7 @@
    "modern": "Province 412",
    "hex": "#b3c2c1",
    "playable": true,
-   "owner": "",
+   "owner": "Rachrohir",
    "tier": 0,
    "terrain": "plains",
    "value": 250,
@@ -2390,7 +2390,9 @@
    "cx": 2743.9545296011,
    "cy": 1815.2164103994978,
    "siege": null,
-   "occ": null,
+   "occ": {
+    "by": "Harondor"
+   },
    "bldOwner": {},
    "availableBld": [
     "fishing_jetties",
@@ -3519,7 +3521,9 @@
    "cx": 3111.7534661401896,
    "cy": 1825.8397114271295,
    "siege": null,
-   "occ": null,
+   "occ": {
+    "by": "Harondor"
+   },
    "bldOwner": {},
    "availableBld": [
     "fishing_jetties"
@@ -4902,7 +4906,9 @@
    "cx": 3028.759515253259,
    "cy": 1651.6482700731842,
    "siege": null,
-   "occ": null,
+   "occ": {
+    "by": "Harondor"
+   },
    "bldOwner": {},
    "availableBld": [
     "iron_mine"
@@ -6129,7 +6135,7 @@
    "modern": "Province 399",
    "hex": "#9de839",
    "playable": true,
-   "owner": "",
+   "owner": "Goblins",
    "tier": 0,
    "terrain": "plains",
    "value": 250,
@@ -6707,7 +6713,9 @@
    "cx": 3226.1178550931454,
    "cy": 1534.347500349005,
    "siege": null,
-   "occ": null,
+   "occ": {
+    "by": "Harondor"
+   },
    "bldOwner": {},
    "availableBld": [
     "sheep_pen"
@@ -6918,11 +6926,11 @@
    "hex": "#572e2e",
    "playable": true,
    "owner": "Woodland Realm",
-   "tier": 1,
+   "tier": 2,
    "terrain": "plains",
-   "value": 500,
+   "value": 850,
    "move": 2,
-   "garrison": 200,
+   "garrison": 10000,
    "bld": [
     "barracks"
    ],
@@ -6942,7 +6950,9 @@
    "cx": 2368.8197732913004,
    "cy": 703.6626869676035,
    "siege": null,
-   "occ": null,
+   "occ": {
+    "by": "Dol Gul Dur"
+   },
    "bldOwner": {},
    "availableBld": [
     "barracks"
@@ -7327,7 +7337,9 @@
    "cx": 2918.8466890873246,
    "cy": 521.2617128609533,
    "siege": null,
-   "occ": null,
+   "occ": {
+    "by": "GreenWood"
+   },
    "bldOwner": {},
    "availableBld": [
     "timber_yard"
@@ -7651,7 +7663,9 @@
    "cx": 1949.394584139265,
    "cy": 399.13754566946056,
    "siege": null,
-   "occ": null,
+   "occ": {
+    "by": "Goblins"
+   },
    "bldOwner": {},
    "availableBld": [
     "iron_mine",
@@ -8367,7 +8381,9 @@
    "cx": 1431.9597626343893,
    "cy": 595.7673284070062,
    "siege": null,
-   "occ": null,
+   "occ": {
+    "by": "Dol Gul Dur"
+   },
    "bldOwner": {},
    "availableBld": [
     "grain_farm"
@@ -10435,9 +10451,562 @@
     0
    ],
    "upkeep": 2012.5
+  },
+  {
+   "name": "Host of Province_25",
+   "faction": "Rhudaur",
+   "men": 2040,
+   "at": "Province_411",
+   "order": null,
+   "units": [
+    "rhudaur_trev_gallorg_wardens",
+    "rhudaur_creothean_raiders",
+    "rhudaur_creothean_raiders",
+    "rhudaur_creothean_raiders",
+    "rhudaur_weather_hill_scavengers",
+    "rhudaur_weather_hill_scavengers",
+    "rhudaur_creothean_hill_riders",
+    "rhudaur_creothean_hill_riders",
+    "rhudaur_corcurian_raiders",
+    "rhudaur_corcurian_raiders",
+    "rhudaur_bondi_spears",
+    "rhudaur_bondi_spears",
+    "rhudaur_bondi_axes",
+    "rhudaur_bondi_axes",
+    "rhudaur_coldfell_spearband",
+    "rhudaur_hillmen_hunters",
+    "rhudaur_hillmen_hunters"
+   ],
+   "upkeep": 7562.5,
+   "xp": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "_startCost": 16050
+  },
+  {
+   "name": "Host of Province_399",
+   "faction": "Goblins",
+   "men": 2400,
+   "at": "Province_410",
+   "order": null,
+   "units": [
+    "goblins_high_chiefton_s_guard",
+    "goblins_cave_trolls",
+    "goblins_goblin_light_infantry",
+    "goblins_goblin_scrappers",
+    "goblins_goblin_warband",
+    "goblins_night_raiders",
+    "goblins_night_raiders",
+    "goblins_mountain_marauders",
+    "goblins_mountain_marauders",
+    "goblins_goblin_blade_warriors",
+    "goblins_scavenged_crossbows",
+    "goblins_scavenged_crossbows",
+    "goblins_mountain_pass_scouts",
+    "goblins_mountain_pass_scouts",
+    "goblins_merc_aor_mordor_uruks",
+    "goblins_merc_aor_mordor_uruks",
+    "goblins_goblin_scrappers",
+    "goblins_goblin_scrappers",
+    "goblins_goblin_light_infantry",
+    "goblins_goblin_light_infantry"
+   ],
+   "upkeep": 6812.5,
+   "xp": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "_startCost": 11875
+  },
+  {
+   "name": "Host of Province_407",
+   "faction": "Dol Gul Dur",
+   "men": 1140,
+   "at": "Province_461",
+   "order": null,
+   "units": [
+    "dol_gul_dur_khamul",
+    "dol_gul_dur_aor_barrow_wights",
+    "dol_gul_dur_aor_barrow_wights",
+    "dol_gul_dur_aor_barrow_wights",
+    "dol_gul_dur_aor_wraiths",
+    "dol_gul_dur_aor_wraiths",
+    "dol_gul_dur_aor_wraiths",
+    "dol_gul_dur_aor_undeads",
+    "dol_gul_dur_aor_undeads",
+    "dol_gul_dur_aor_undeads"
+   ],
+   "upkeep": 4075,
+   "xp": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "_startCost": 6875
+  },
+  {
+   "name": "Host of Province_406",
+   "faction": "Dale",
+   "men": 1960,
+   "at": "Province_406",
+   "order": null,
+   "units": [
+    "dale_aor_rhovanion_regents",
+    "dale_watch_post_sentries",
+    "dale_watch_post_sentries",
+    "dale_shipmen",
+    "dale_shipmen",
+    "dale_shipmen",
+    "dale_shipmen",
+    "dale_shipmen",
+    "dale_yeomen",
+    "dale_yeomen",
+    "dale_yeomen",
+    "dale_yeomen",
+    "dale_rivermen",
+    "dale_spear_militia",
+    "dale_spear_militia",
+    "dale_dale_calvary_regiment"
+   ],
+   "upkeep": 6025,
+   "xp": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "_startCost": 6925
+  },
+  {
+   "name": "Host of Province_407",
+   "faction": "Dol Gul Dur",
+   "men": 1080,
+   "at": "Province_342",
+   "order": null,
+   "units": [
+    "dol_gul_dur_servants_of_the_eye",
+    "dol_gul_dur_mirkwood_spiders",
+    "dol_gul_dur_mirkwood_spiders",
+    "dol_gul_dur_mirkwood_spiders",
+    "dol_gul_dur_mirkwood_spiders",
+    "dol_gul_dur_mirkwood_reavers",
+    "dol_gul_dur_mirkwood_reavers",
+    "dol_gul_dur_mirkwood_reavers",
+    "dol_gul_dur_mirkwood_reavers"
+   ],
+   "upkeep": 5237.5,
+   "xp": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "_startCost": 9775
+  },
+  {
+   "name": "Host of Province_412",
+   "faction": "Rachrohir",
+   "men": 580,
+   "at": "Province_396",
+   "order": null,
+   "units": [
+    "rachrohir_wainrider_nobles",
+    "rachrohir_mercs_clan_axemen",
+    "rachrohir_mercs_clan_huntsmen",
+    "rachrohir_mercs_clan_raiders",
+    "rachrohir_mercs_clan_spearmen"
+   ],
+   "upkeep": 1850,
+   "xp": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "_startCost": 1500
+  },
+  {
+   "name": "Host of Province_412",
+   "faction": "Rachrohir",
+   "men": 580,
+   "at": "Province_327",
+   "order": null,
+   "units": [
+    "rachrohir_wainrider_nobles",
+    "rachrohir_mercs_clan_axemen",
+    "rachrohir_mercs_clan_huntsmen",
+    "rachrohir_mercs_clan_spearmen",
+    "rachrohir_mercs_clan_raiders"
+   ],
+   "upkeep": 1850,
+   "xp": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "_startCost": 0
+  },
+  {
+   "name": "Host of Province_412",
+   "faction": "Rachrohir",
+   "men": 580,
+   "at": "Province_72",
+   "order": null,
+   "units": [
+    "rachrohir_wainrider_nobles",
+    "rachrohir_mercs_clan_axemen",
+    "rachrohir_mercs_clan_huntsmen",
+    "rachrohir_mercs_clan_raiders",
+    "rachrohir_mercs_clan_spearmen"
+   ],
+   "upkeep": 1850,
+   "xp": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "_startCost": 0
+  },
+  {
+   "name": "Host of Province_412",
+   "faction": "Rachrohir",
+   "men": 580,
+   "at": "Province_371",
+   "order": null,
+   "units": [
+    "rachrohir_wainrider_nobles",
+    "rachrohir_mercs_clan_raiders",
+    "rachrohir_mercs_clan_spearmen",
+    "rachrohir_mercs_clan_huntsmen",
+    "rachrohir_mercs_clan_axemen"
+   ],
+   "upkeep": 1850,
+   "xp": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "_startCost": 0
   }
  ],
  "log": [
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_412 moved Province_412 → Province_371",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Rachrohir raised a host at Province_412",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_412 moved Province_412 → Province_72",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Rachrohir raised a host at Province_412",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_412 moved Province_412 → Province_327",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Rachrohir raised a host at Province_412",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_412 moved Province_412 → Province_396",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Rachrohir raised a host at Province_412",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Rachrohir annexed Province_412 (from Drudain)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Rachrohir occupied Province_412 (held by Drudain)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Drudain raised a host at Province_412",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Drudain annexed Province_412 (from Harondor)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Drudain occupied Province_412 (held by Harondor)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Harondor raised a host at Province_412",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Harondor annexed Province_412 (from )",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Harondor occupied Province_412 (held by )",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Harondor occupied Province_72 (held by Mordor)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Harondor occupied Province_327 (held by Mordor)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Harondor occupied Province_371 (held by Mordor)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Harondor occupied Province_396 (held by Mordor)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Dol Gul Dur occupied Province_342 (held by Woodland Realm)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_407 moved Province_407 → Province_342",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Dol Gul Dur raised a host at Province_407",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "GreenWood occupied Province_406 (held by Dale)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Dale raised a host at Province_406",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Goblins occupied Province_410 (held by Khazad-dum)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Dol Gul Dur occupied Province_461 (held by Imraldris)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_407 moved Province_407 → Province_461",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Dol Gul Dur raised a host at Province_407",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_399 moved Province_380 → Province_410",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_399 moved Province_399 → Province_380",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Goblins raised a host at Province_399",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Goblins annexed Province_399 (from )",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Goblins occupied Province_399 (held by )",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_25 moved Province_25 → Province_411",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Rhudaur raised a host at Province_25",
+   "kind": "",
+   "detail": null
+  },
   {
    "t": 11,
    "d": "Autumn · S.R. 1420 (T.A. 3020)",
