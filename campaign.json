@@ -115,7 +115,7 @@
    "id": "Rhurrim",
    "name": "Rhurrim",
    "color": "#7A263A",
-   "treasury": 12352,
+   "treasury": 1102,
    "capital": "Province_436",
    "zeal": 10
   },
@@ -2637,7 +2637,7 @@
    ],
    "displayName": "Rhunnic Plains",
    "bldLevel": {
-    "barracks": 2,
+    "barracks": 3,
     "timber_yard": 3
    },
    "cx": 3531.358243430891,
@@ -2822,7 +2822,7 @@
    ],
    "displayName": "Sehair-Ru-Rust",
    "bldLevel": {
-    "silver_mine": 2
+    "silver_mine": 3
    },
    "cx": 3395.9697845507094,
    "cy": 1045.2062720516478,
@@ -2840,11 +2840,11 @@
     {
      "key": "silver_mine",
      "kind": "tradeUpgrade",
-     "toLevel": 3,
+     "toLevel": 4,
      "payer": "Rhurrim",
-     "cost": 2000,
-     "startedTurn": 9,
-     "startedDate": "Spring 1420"
+     "cost": 3000,
+     "startedTurn": 10,
+     "startedDate": "Summer 1420"
     }
    ],
    "raid": null
@@ -4117,7 +4117,7 @@
     "Province_460"
    ],
    "bldLevel": {
-    "gold_mine": 2
+    "gold_mine": 3
    },
    "cx": 3710.7356774138952,
    "cy": 753.4283447575526,
@@ -4131,17 +4131,7 @@
     "gold_mine": "Rhurrim"
    },
    "upg": null,
-   "buildQueue": [
-    {
-     "key": "gold_mine",
-     "kind": "tradeUpgrade",
-     "toLevel": 3,
-     "payer": "Rhurrim",
-     "cost": 2000,
-     "startedTurn": 9,
-     "startedDate": "Spring 1420"
-    }
-   ],
+   "buildQueue": [],
    "raid": null
   },
   {
@@ -5589,7 +5579,7 @@
    ],
    "displayName": "Gorgryth",
    "bldLevel": {
-    "copper_mine": 2,
+    "copper_mine": 3,
     "barracks": 3
    },
    "cx": 3670.6266183838484,
@@ -5606,17 +5596,7 @@
     "barracks": "Rhurrim"
    },
    "upg": null,
-   "buildQueue": [
-    {
-     "key": "copper_mine",
-     "kind": "tradeUpgrade",
-     "toLevel": 3,
-     "payer": "Rhurrim",
-     "cost": 1750,
-     "startedTurn": 9,
-     "startedDate": "Spring 1420"
-    }
-   ],
+   "buildQueue": [],
    "raid": null
   },
   {
@@ -5698,7 +5678,7 @@
    ],
    "displayName": "Faludar",
    "bldLevel": {
-    "fishing_jetties": 2
+    "fishing_jetties": 3
    },
    "cx": 3201.976918367347,
    "cy": 1192.941775510204,
@@ -5716,11 +5696,11 @@
     {
      "key": "fishing_jetties",
      "kind": "tradeUpgrade",
-     "toLevel": 3,
+     "toLevel": 4,
      "payer": "Rhurrim",
-     "cost": 1650,
-     "startedTurn": 9,
-     "startedDate": "Spring 1420"
+     "cost": 2500,
+     "startedTurn": 10,
+     "startedDate": "Summer 1420"
     }
    ],
    "raid": null
@@ -5853,7 +5833,7 @@
     "Province_460"
    ],
    "bldLevel": {
-    "grain_farm": 2
+    "grain_farm": 3
    },
    "cx": 3682.1593431586607,
    "cy": 941.5053220524018,
@@ -5867,17 +5847,7 @@
     "grain_farm": "Rhurrim"
    },
    "upg": null,
-   "buildQueue": [
-    {
-     "key": "grain_farm",
-     "kind": "tradeUpgrade",
-     "toLevel": 3,
-     "payer": "Rhurrim",
-     "cost": 1500,
-     "startedTurn": 9,
-     "startedDate": "Spring 1420"
-    }
-   ],
+   "buildQueue": [],
    "raid": null
   },
   {
@@ -6364,7 +6334,7 @@
     "Province_458"
    ],
    "bldLevel": {
-    "grain_farm": 2,
+    "grain_farm": 3,
     "barracks": 3
    },
    "cx": 3372.000628585949,
@@ -6381,17 +6351,7 @@
     "barracks": "Rhurrim"
    },
    "upg": null,
-   "buildQueue": [
-    {
-     "key": "grain_farm",
-     "kind": "tradeUpgrade",
-     "toLevel": 3,
-     "payer": "Rhurrim",
-     "cost": 1500,
-     "startedTurn": 9,
-     "startedDate": "Spring 1420"
-    }
-   ],
+   "buildQueue": [],
    "raid": null
   },
   {
@@ -7746,7 +7706,17 @@
     "grain_farm": "Khand"
    },
    "upg": null,
-   "buildQueue": [],
+   "buildQueue": [
+    {
+     "key": "grain_farm",
+     "kind": "tradeUpgrade",
+     "toLevel": 4,
+     "payer": "Rhurrim",
+     "cost": 2250,
+     "startedTurn": 10,
+     "startedDate": "Summer 1420"
+    }
+   ],
    "raid": null
   },
   {
@@ -10466,6 +10436,83 @@
   }
  ],
  "log": [
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Rhurrim starts upgrading Silver Mine at Province_348 to Level 4 (3,000 castas)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Rhurrim starts upgrading Grain Farm at Province_385 to Level 4 (2,250 castas)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Silver Mine at Province_348 reaches Level 3 — it now yields 200 castas each season.",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Grain Farm at Province_460 reaches Level 3 — it now yields 150 castas each season.",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Gold Mine at Province_357 reaches Level 3 — it now yields 175 castas each season.",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Copper Mine at Province_33 reaches Level 3 — it now yields 150 castas each season.",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Grain Farm at Province_458 reaches Level 3 — it now yields 150 castas each season.",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Barracks at Province_436 reaches Level 3 — units through Tier 3 are now recruitable.",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Rhurrim starts upgrading Barracks at Province_436 to Level 3 (3,500 castas)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Rhurrim starts upgrading Fishing Jetties at Province_386 to Level 4 (2,500 castas)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Fishing Jetties at Province_386 reaches Level 3 — it now yields 150 castas each season.",
+   "kind": "",
+   "detail": null
+  },
   {
    "t": 10,
    "d": "Summer · S.R. 1420 (T.A. 3020)",
