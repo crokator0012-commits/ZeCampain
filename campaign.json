@@ -107,7 +107,7 @@
    "id": "Woodland Realm",
    "name": "Woodland Realm",
    "color": "#28603B",
-   "treasury": 3903,
+   "treasury": 503,
    "capital": "Province_392",
    "zeal": 10
   },
@@ -9150,16 +9150,32 @@
   {
    "name": "Host of Province_392",
    "faction": "Woodland Realm",
-   "men": 120,
+   "men": 1180,
    "at": "Province_375",
    "order": null,
    "units": [
-    "woodland_realm_legolas"
+    "woodland_realm_legolas",
+    "woodland_realm_forest_archers",
+    "woodland_realm_forest_archers",
+    "woodland_realm_lasgalen_axes",
+    "woodland_realm_forest_sentinels",
+    "woodland_realm_forest_spears",
+    "woodland_realm_forest_spears",
+    "woodland_realm_forest_spears",
+    "woodland_realm_forest_spears"
    ],
    "xp": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
     0
    ],
-   "upkeep": 762.5,
+   "upkeep": 4475,
    "_startCost": 16175
   },
   {
@@ -10393,26 +10409,6 @@
    "_startCost": 14000
   },
   {
-   "name": "Host of Province_392",
-   "faction": "Woodland Realm",
-   "men": 500,
-   "at": "Province_392",
-   "order": null,
-   "units": [
-    "woodland_realm_forest_archers",
-    "woodland_realm_forest_archers",
-    "woodland_realm_lasgalen_axes",
-    "woodland_realm_forest_sentinels"
-   ],
-   "xp": [
-    0,
-    0,
-    0,
-    0
-   ],
-   "upkeep": 2012.5
-  },
-  {
    "name": "Host of Province_25",
    "faction": "Rhudaur",
    "men": 2040,
@@ -10814,6 +10810,55 @@
   }
  ],
  "log": [
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Woodland Realm ends its turn — Anduin Vale to move.",
+   "kind": "turn",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_392 merges into Host of Province_392 at Province_375 (8 regiments)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_392 moved Province_427 → Province_375",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_392 moved Province_392 → Province_427",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_392 merges into Host of Province_392 at Province_392 (4 regiments)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Woodland Realm mustered Host of Province_392 at Province_392 (4 regiments · 3,400 castas)",
+   "kind": "battle",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Woodland Realm grew tired of waiting on Anduin Vale and skips ahead — Anduin Vale keeps its turn for later this round.",
+   "kind": "turn",
+   "detail": null
+  },
   {
    "t": 11,
    "d": "Autumn · S.R. 1420 (T.A. 3020)",
@@ -199607,7 +199652,8 @@
  "moved": [
   "Dorvinion",
   "Khazad-dum",
-  "Ered Luin"
+  "Ered Luin",
+  "Woodland Realm"
  ],
  "pendingReview": false
 }
