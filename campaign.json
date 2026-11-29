@@ -115,7 +115,7 @@
    "id": "Rhurrim",
    "name": "Rhurrim",
    "color": "#7A263A",
-   "treasury": 13205,
+   "treasury": 11205,
    "capital": "Province_436",
    "zeal": 10
   },
@@ -123,7 +123,7 @@
    "id": "Rhudaur",
    "name": "Rhudaur",
    "color": "#5F4B8B",
-   "treasury": 7838,
+   "treasury": 9838,
    "capital": "Province_432",
    "zeal": 10
   },
