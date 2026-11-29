@@ -3554,7 +3554,7 @@
     "Province_414",
     "Province_444"
    ],
-   "displayName": "Far Harad",
+   "displayName": "Mahud",
    "bldLevel": {
     "exotic_animal_pen": 1,
     "barracks": 1
@@ -3756,7 +3756,7 @@
    "upg": null,
    "buildQueue": [],
    "raid": null,
-   "displayName": "EastFold"
+   "displayName": "Goy Slop Town"
   },
   {
    "id": "Province_13",
@@ -6130,12 +6130,12 @@
    "modern": "Province 384",
    "hex": "#8a0f3a",
    "playable": true,
-   "owner": "Gundabad",
-   "tier": 2,
+   "owner": "Rhudaur",
+   "tier": 1,
    "terrain": "plains",
-   "value": 850,
+   "value": 500,
    "move": 2,
-   "garrison": 10000,
+   "garrison": 7500,
    "bld": [
     "barracks",
     "goat_pen"
@@ -7198,7 +7198,7 @@
     "Province_438",
     "Province_72"
    ],
-   "displayName": "Akah Hills",
+   "displayName": "Akha Hills",
    "bldLevel": {
     "copper_mine": 4
    },
@@ -7238,7 +7238,7 @@
     "Province_346",
     "Province_376"
    ],
-   "displayName": "Helms Deep",
+   "displayName": "Helms Jizz",
    "bldLevel": {
     "gem_mine": 2,
     "barracks": 2
@@ -8232,7 +8232,7 @@
     "Province_462",
     "Province_463"
    ],
-   "displayName": "far harad",
+   "displayName": "East Harad",
    "bldLevel": {
     "copper_mine": 1
    },
@@ -9293,55 +9293,19 @@
   {
    "name": "Host of Province_432",
    "faction": "Rhudaur",
-   "men": 2400,
+   "men": 180,
    "at": "Province_384",
    "order": null,
    "units": [
     "rhudaur_trev_duvardain_reavers",
-    "rhudaur_cocurian_axe_hird",
-    "rhudaur_cocurian_axe_hird",
-    "rhudaur_weather_hill_scavengers",
-    "rhudaur_weather_hill_scavengers",
-    "rhudaur_coldfell_spearband",
-    "rhudaur_ettenmoor_marksmen",
-    "rhudaur_corcurian_raiders",
-    "rhudaur_ettenmoor_marksmen",
-    "rhudaur_ettenmoor_marksmen",
-    "rhudaur_ettenmoor_marksmen",
-    "rhudaur_weather_hill_scavengers",
-    "rhudaur_coldfell_spearband",
-    "rhudaur_coldfell_spearband",
-    "rhudaur_weather_hill_scavengers",
-    "rhudaur_weather_hill_scavengers",
-    "rhudaur_weather_hill_scavengers",
-    "rhudaur_cocurian_axe_hird",
-    "rhudaur_cocurian_axe_hird",
-    "rhudaur_cocurian_axe_hird"
+    "rhudaur_ettenmoor_marksmen"
    ],
    "xp": [
     0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
+    1
    ],
-   "upkeep": 8300,
-   "_startCost": 10900
+   "upkeep": 975,
+   "_startCost": 1950
   },
   {
    "name": "Host of Province_305",
@@ -9656,59 +9620,6 @@
    "_startCost": 1500
   },
   {
-   "name": "Host of Province_393",
-   "faction": "Gundabad",
-   "men": 2280,
-   "at": "Province_384",
-   "order": null,
-   "units": [
-    "gundabad_red_citadel_guards",
-    "gundabad_gundabad_wargs",
-    "gundabad_gundabad_wargs",
-    "gundabad_orc_marauders",
-    "gundabad_orc_marauders",
-    "gundabad_orc_marauders",
-    "gundabad_orc_marauders",
-    "gundabad_mountain_orc_stalkers",
-    "gundabad_mountain_orc_stalkers",
-    "gundabad_mountain_orc_reavers",
-    "gundabad_merc_aor_warg_pack",
-    "gundabad_night_hunters",
-    "gundabad_night_hunters",
-    "gundabad_night_hunters",
-    "gundabad_mountain_orc_reavers",
-    "gundabad_night_hunters",
-    "gundabad_mountain_orc_stalkers",
-    "gundabad_mountain_orc_reavers",
-    "gundabad_merc_aor_rhudaur_infantry",
-    "gundabad_merc_aor_rhudaur_infantry"
-   ],
-   "xp": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "upkeep": 7550,
-   "_startCost": 13075
-  },
-  {
    "name": "Host of Province_390_split_1",
    "faction": "Gondor",
    "men": 2340,
@@ -9779,47 +9690,33 @@
   {
    "name": "Host of Province_390",
    "faction": "Ered Luin",
-   "men": 1990,
-   "at": "Province_384",
+   "men": 1120,
+   "at": "Province_419",
    "order": null,
    "units": [
     "ered_luin_s_firebeard_orc_hunters",
     "ered_luin_s_firebeard_orc_hunters",
-    "ered_luin_s_broadbeam_pikes",
-    "ered_luin_s_broadbeam_axe_warriors",
-    "ered_luin_s_broadbeam_axe_warriors",
-    "ered_luin_s_broadbeam_axe_warriors",
     "ered_luin_aor_s_bridge_wardens",
     "ered_luin_s_tumunzahar_distinguished",
     "ered_luin_mercs_mercs_s_noldorian_borderguards",
     "ered_luin_s_broadbeam_axe_warriors",
-    "ered_luin_s_broadbeam_axe_warriors",
-    "ered_luin_s_broadbeam_axe_warriors",
     "ered_luin_aor_s_bridge_wardens",
     "ered_luin_mercs_mercs_s_noldorian_borderguards",
-    "ered_luin_s_firebeard_hammers",
     "ered_luin_s_firebeard_hammers"
    ],
    "xp": [
-    1,
-    1,
-    1,
+    3,
     2,
     0,
     1,
-    0,
-    1,
-    0,
     2,
     2,
     2,
     2,
-    2,
-    2,
-    2
+    3
    ],
-   "upkeep": 7800,
-   "_startCost": 15600
+   "upkeep": 4450,
+   "_startCost": 10975
   },
   {
    "name": "Host of Province_334",
@@ -10657,6 +10554,55 @@
   }
  ],
  "log": [
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_390 moved Province_384 → Province_419",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Rhudaur annexed Province_384 (from Gundabad)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Rhudaur occupied Province_384 (held by Gundabad)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Ered Luin annexed Province_419 (from Rhudaur)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Ered Luin occupied Province_419 (held by Rhudaur)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Rhudaur annexed Province_419 (from Ered Luin)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Rhudaur occupied Province_419 (held by Ered Luin)",
+   "kind": "",
+   "detail": null
+  },
   {
    "t": 10,
    "d": "Summer · S.R. 1420 (T.A. 3020)",
