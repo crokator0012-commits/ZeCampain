@@ -1534,7 +1534,7 @@
    ],
    "displayName": "Rhudar",
    "bldLevel": {
-    "barracks": 2,
+    "barracks": 3,
     "fur_trappers_camp": 3
    },
    "cx": 1856.7605374077978,
@@ -1551,17 +1551,7 @@
     "fur_trappers_camp": "Rhudaur"
    },
    "upg": null,
-   "buildQueue": [
-    {
-     "key": "barracks",
-     "kind": "barracksUpgrade",
-     "toLevel": 3,
-     "payer": "Rhudaur",
-     "cost": 3500,
-     "startedTurn": 8,
-     "startedDate": "Winter 1419"
-    }
-   ],
+   "buildQueue": [],
    "raid": null
   },
   {
@@ -10524,6 +10514,13 @@
   }
  ],
  "log": [
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Barracks at Province_432 reaches Level 3 — units through Tier 3 are now recruitable.",
+   "kind": "",
+   "detail": null
+  },
   {
    "t": 10,
    "d": "Summer · S.R. 1420 (T.A. 3020)",
