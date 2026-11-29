@@ -8653,7 +8653,7 @@
    ],
    "displayName": "dale",
    "bldLevel": {
-    "barracks": 2,
+    "barracks": 3,
     "goat_pen": 1
    },
    "cx": 2544.417806952663,
@@ -8674,17 +8674,7 @@
     "goat_pen": "Dale"
    },
    "upg": null,
-   "buildQueue": [
-    {
-     "key": "barracks",
-     "kind": "barracksUpgrade",
-     "toLevel": 3,
-     "payer": "Dale",
-     "cost": 3500,
-     "startedTurn": 9,
-     "startedDate": "Spring 1420"
-    }
-   ],
+   "buildQueue": [],
    "raid": null
   },
   {
@@ -10436,6 +10426,13 @@
   }
  ],
  "log": [
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Barracks at Province_388 reaches Level 3 — units through Tier 3 are now recruitable.",
+   "kind": "",
+   "detail": null
+  },
   {
    "t": 10,
    "d": "Summer · S.R. 1420 (T.A. 3020)",
