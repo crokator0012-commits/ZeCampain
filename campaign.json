@@ -35,7 +35,7 @@
    "id": "Goblins",
    "name": "Goblins",
    "color": "#5B6B21",
-   "treasury": 9099965,
+   "treasury": 9098965,
    "capital": null,
    "zeal": 10
   },
@@ -935,7 +935,7 @@
    ],
    "displayName": "Cirith ungol",
    "bldLevel": {
-    "goat_pen": 2
+    "goat_pen": 3
    },
    "cx": 2549.528846777857,
    "cy": 1633.6285287818807,
@@ -947,17 +947,7 @@
    "availableBld": [],
    "availableBldOwner": {},
    "upg": null,
-   "buildQueue": [
-    {
-     "key": "goat_pen",
-     "kind": "tradeUpgrade",
-     "toLevel": 3,
-     "payer": "Mordor",
-     "cost": 1500,
-     "startedTurn": 10,
-     "startedDate": "Summer 1420"
-    }
-   ],
+   "buildQueue": [],
    "raid": null
   },
   {
@@ -1593,7 +1583,9 @@
    "cx": 866.145450209338,
    "cy": 280.75698235200593,
    "siege": null,
-   "occ": null,
+   "occ": {
+    "by": "Goblins"
+   },
    "bldOwner": {},
    "availableBld": [
     "goat_pen"
@@ -1757,7 +1749,7 @@
    "modern": "Province 412",
    "hex": "#b3c2c1",
    "playable": true,
-   "owner": "Rachrohir",
+   "owner": "Goblins",
    "tier": 0,
    "terrain": "plains",
    "value": 250,
@@ -7599,7 +7591,7 @@
    ],
    "displayName": "Northern Ithilien",
    "bldLevel": {
-    "sheep_pen": 2
+    "sheep_pen": 3
    },
    "cx": 2406.0400492914355,
    "cy": 1560.7565003080715,
@@ -7613,17 +7605,7 @@
     "sheep_pen": "Gondor"
    },
    "upg": null,
-   "buildQueue": [
-    {
-     "key": "sheep_pen",
-     "kind": "tradeUpgrade",
-     "toLevel": 3,
-     "payer": "Mordor",
-     "cost": 1500,
-     "startedTurn": 10,
-     "startedDate": "Summer 1420"
-    }
-   ],
+   "buildQueue": [],
    "raid": null
   },
   {
@@ -10779,9 +10761,111 @@
     0
    ],
    "_startCost": 2600
+  },
+  {
+   "name": "Host of Province_412",
+   "faction": "Goblins",
+   "men": 2380,
+   "at": "Province_4",
+   "order": null,
+   "units": [
+    "goblins_high_chiefton_s_guard",
+    "goblins_night_raiders",
+    "goblins_night_raiders",
+    "goblins_night_raiders",
+    "goblins_night_raiders",
+    "goblins_goblin_scrappers",
+    "goblins_goblin_scrappers",
+    "goblins_goblin_light_infantry",
+    "goblins_goblin_light_infantry",
+    "goblins_mountain_marauders",
+    "goblins_cave_trolls",
+    "goblins_goblin_heavy_archer",
+    "goblins_goblin_heavy_archer",
+    "goblins_goblin_spearmen",
+    "goblins_mercs_aor_gundabad_warg",
+    "goblins_snaga_javelins",
+    "goblins_snaga_javelins",
+    "goblins_snaga_javelins",
+    "goblins_goblin_warband",
+    "goblins_goblin_warband"
+   ],
+   "upkeep": 6562.5,
+   "xp": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "_startCost": 0
   }
  ],
  "log": [
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Goblins occupied Province_4 (held by Ered Luin)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_412 moved Province_412 → Province_4",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Goblins raised a host at Province_412",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Goblins annexed Province_412 (from Rachrohir)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Goblins occupied Province_412 (held by Rachrohir)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Goat Pen at Province_425 reaches Level 3 — it now yields 150 castas each season.",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Sheep Pen at Province_413 reaches Level 3 — it now yields 150 castas each season.",
+   "kind": "",
+   "detail": null
+  },
   {
    "t": 11,
    "d": "Autumn · S.R. 1420 (T.A. 3020)",
