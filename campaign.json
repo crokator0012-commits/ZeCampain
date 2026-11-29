@@ -19,7 +19,7 @@
    "id": "Dorvinion",
    "name": "Dorwinion",
    "color": "#7B1FA2",
-   "treasury": 1394,
+   "treasury": 0,
    "capital": "Province_22",
    "zeal": 10
   },
@@ -107,7 +107,7 @@
    "id": "Woodland Realm",
    "name": "Woodland Realm",
    "color": "#28603B",
-   "treasury": 2503,
+   "treasury": 3903,
    "capital": "Province_392",
    "zeal": 10
   },
@@ -3549,7 +3549,7 @@
     "Province_414",
     "Province_444"
    ],
-   "displayName": "Far Harad",
+   "displayName": "Mahud",
    "bldLevel": {
     "exotic_animal_pen": 1,
     "barracks": 1
@@ -3741,7 +3741,7 @@
    "upg": null,
    "buildQueue": [],
    "raid": null,
-   "displayName": "EastFold"
+   "displayName": "Goy Slop Town"
   },
   {
    "id": "Province_13",
@@ -7177,7 +7177,7 @@
     "Province_346",
     "Province_376"
    ],
-   "displayName": "Helms Deep",
+   "displayName": "Helms Jizz",
    "bldLevel": {
     "gem_mine": 2,
     "barracks": 2
@@ -8175,7 +8175,7 @@
     "Province_462",
     "Province_463"
    ],
-   "displayName": "far harad",
+   "displayName": "East Harad",
    "bldLevel": {
     "copper_mine": 1
    },
@@ -9150,49 +9150,17 @@
   {
    "name": "Host of Province_392",
    "faction": "Woodland Realm",
-   "men": 2080,
-   "at": "Province_342",
+   "men": 120,
+   "at": "Province_375",
    "order": null,
    "units": [
-    "woodland_realm_legolas",
-    "woodland_realm_silvan_axes",
-    "woodland_realm_silvan_axes",
-    "woodland_realm_forest_archers",
-    "woodland_realm_forest_archers",
-    "woodland_realm_silvan_spears",
-    "woodland_realm_forest_sentinels",
-    "woodland_realm_silvan_archers",
-    "woodland_realm_forest_axes",
-    "woodland_realm_forest_axes",
-    "woodland_realm_silvan_lookouts",
-    "woodland_realm_forest_riders",
-    "woodland_realm_forest_spears",
-    "woodland_realm_lasgalen_axes",
-    "woodland_realm_lasgalen_axes",
-    "woodland_realm_silvan_archers",
-    "woodland_realm_forest_sentinels"
+    "woodland_realm_legolas"
    ],
    "xp": [
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
     0
    ],
-   "upkeep": 8087.5,
-   "_startCost": 18825
+   "upkeep": 762.5,
+   "_startCost": 16175
   },
   {
    "name": "Host of Province_436",
@@ -10625,33 +10593,23 @@
   {
    "name": "Host of Province_407",
    "faction": "Dol Gul Dur",
-   "men": 1080,
+   "men": 420,
    "at": "Province_342",
    "order": null,
    "units": [
     "dol_gul_dur_servants_of_the_eye",
     "dol_gul_dur_mirkwood_spiders",
-    "dol_gul_dur_mirkwood_spiders",
-    "dol_gul_dur_mirkwood_spiders",
-    "dol_gul_dur_mirkwood_spiders",
     "dol_gul_dur_mirkwood_reavers",
-    "dol_gul_dur_mirkwood_reavers",
-    "dol_gul_dur_mirkwood_reavers",
-    "dol_gul_dur_mirkwood_reavers"
+    "dol_gul_dur_nazgul"
    ],
-   "upkeep": 5237.5,
+   "upkeep": 2812.5,
    "xp": [
-    0,
-    0,
-    0,
-    0,
-    0,
     0,
     0,
     0,
     0
    ],
-   "_startCost": 9775
+   "_startCost": 3875
   },
   {
    "name": "Host of Province_412",
@@ -10856,6 +10814,13 @@
   }
  ],
  "log": [
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_392 moved Province_342 → Province_375",
+   "kind": "",
+   "detail": null
+  },
   {
    "t": 11,
    "d": "Autumn · S.R. 1420 (T.A. 3020)",
