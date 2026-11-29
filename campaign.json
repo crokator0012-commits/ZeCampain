@@ -8872,12 +8872,12 @@
    "modern": "Province 380",
    "hex": "#7f0000",
    "playable": true,
-   "owner": "Gundabad",
-   "tier": 1,
+   "owner": "Khazad-dum",
+   "tier": 0,
    "terrain": "plains",
-   "value": 500,
+   "value": 250,
    "move": 2,
-   "garrison": 7500,
+   "garrison": 50,
    "bld": [
     "goat_pen"
    ],
@@ -9536,26 +9536,17 @@
   {
    "name": "Host of Province_442",
    "faction": "Khazad-dum",
-   "men": 2220,
+   "men": 1100,
    "at": "Province_380",
    "order": null,
    "units": [
     "khazad_dum_mountain_travellers",
     "khazad_dum_aor_protectors_of_azanulbizar",
-    "khazad_dum_dwarven_miners",
-    "khazad_dum_longbeard_spearmen",
-    "khazad_dum_dwarrowdelf_swordsmen",
-    "khazad_dum_dwarrowdelf_swordsmen",
     "khazad_dum_hunters_of_khazad_dum",
     "khazad_dum_hunters_of_khazad_dum",
     "khazad_dum_aor_guards_of_durins_gate",
     "khazad_dum_wardens_of_the_deep",
     "khazad_dum_darrowdelf_axe_throwers",
-    "khazad_dum_longbeard_spearmen",
-    "khazad_dum_aor_protectors_of_azanulbizar",
-    "khazad_dum_dwarrowdelf_swordsmen",
-    "khazad_dum_dwarrowdelf_swordsmen",
-    "khazad_dum_mountain_travellers",
     "khazad_dum_hunters_of_khazad_dum",
     "khazad_dum_hunters_of_khazad_dum"
    ],
@@ -9566,21 +9557,12 @@
     0,
     0,
     0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0,
+    1,
     0,
     0
    ],
-   "upkeep": 7837.5,
-   "_startCost": 9875
+   "upkeep": 4200,
+   "_startCost": 15675
   },
   {
    "name": "Host of Province_409",
@@ -9894,7 +9876,7 @@
    "name": "Host of Province_10",
    "faction": "Erebor",
    "men": 2140,
-   "at": "Province_421",
+   "at": "Province_465",
    "order": null,
    "units": [
     "erebor_dwarven_miners",
@@ -10554,6 +10536,27 @@
   }
  ],
  "log": [
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_10 moved Province_421 → Province_465",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Khazad-dum annexed Province_380 (from Gundabad)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Khazad-dum occupied Province_380 (held by Gundabad)",
+   "kind": "",
+   "detail": null
+  },
   {
    "t": 10,
    "d": "Summer · S.R. 1420 (T.A. 3020)",
