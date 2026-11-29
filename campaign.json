@@ -147,7 +147,7 @@
    "id": "Khazad-dum",
    "name": "Khazad-dum",
    "color": "#616161",
-   "treasury": 7919,
+   "treasury": 1544,
    "capital": "Province_442",
    "zeal": 10
   },
@@ -3549,7 +3549,7 @@
     "Province_414",
     "Province_444"
    ],
-   "displayName": "Mahud",
+   "displayName": "Far Harad",
    "bldLevel": {
     "exotic_animal_pen": 1,
     "barracks": 1
@@ -3741,7 +3741,7 @@
    "upg": null,
    "buildQueue": [],
    "raid": null,
-   "displayName": "Goy Slop Town"
+   "displayName": "EastFold"
   },
   {
    "id": "Province_13",
@@ -7137,7 +7137,7 @@
     "Province_438",
     "Province_72"
    ],
-   "displayName": "Akha Hills",
+   "displayName": "Akah Hills",
    "bldLevel": {
     "copper_mine": 4
    },
@@ -7177,7 +7177,7 @@
     "Province_346",
     "Province_376"
    ],
-   "displayName": "Helms Jizz",
+   "displayName": "Helms Deep",
    "bldLevel": {
     "gem_mine": 2,
     "barracks": 2
@@ -8185,7 +8185,7 @@
     "Province_462",
     "Province_463"
    ],
-   "displayName": "East Harad",
+   "displayName": "far harad",
    "bldLevel": {
     "copper_mine": 1
    },
@@ -10814,9 +10814,58 @@
     0
    ],
    "_startCost": 0
+  },
+  {
+   "name": "Host of Province_435",
+   "faction": "Khazad-dum",
+   "men": 1000,
+   "at": "Province_435",
+   "order": null,
+   "units": [
+    "khazad_dum_dwarrowdelf_swordsmen",
+    "khazad_dum_dwarrowdelf_swordsmen",
+    "khazad_dum_hunters_of_khazad_dum",
+    "khazad_dum_hunters_of_khazad_dum",
+    "khazad_dum_mountain_travellers",
+    "khazad_dum_longbeard_spearmen",
+    "khazad_dum_longbeard_spearmen",
+    "khazad_dum_hunters_of_khazad_dum"
+   ],
+   "xp": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "upkeep": 3187.5
   }
  ],
  "log": [
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Khazad-dum ends its turn — Anduin Vale to move.",
+   "kind": "turn",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Khazad-dum mustered Host of Province_435 at Province_435 (8 regiments · 6,375 castas)",
+   "kind": "battle",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Khazad-dum grew tired of waiting on Anduin Vale and skips ahead — Anduin Vale keeps its turn for later this round.",
+   "kind": "turn",
+   "detail": null
+  },
   {
    "t": 11,
    "d": "Autumn · S.R. 1420 (T.A. 3020)",
@@ -199545,7 +199594,8 @@
   }
  ],
  "moved": [
-  "Dorvinion"
+  "Dorvinion",
+  "Khazad-dum"
  ],
  "pendingReview": false
 }
