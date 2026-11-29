@@ -27,7 +27,7 @@
    "id": "Dunland",
    "name": "Dunland",
    "color": "#6D4C41",
-   "treasury": 5665,
+   "treasury": 515,
    "capital": "Province_334",
    "zeal": 7
   },
@@ -4203,7 +4203,7 @@
    "displayName": "northern endwaith",
    "bldLevel": {
     "timber_yard": 2,
-    "fishing_jetties": 2
+    "fishing_jetties": 3
    },
    "cx": 1341.4611517154694,
    "cy": 1151.2695870769517,
@@ -6957,7 +6957,7 @@
    ],
    "displayName": "Dunlending Heartlands",
    "bldLevel": {
-    "barracks": 2,
+    "barracks": 3,
     "fur_trappers_camp": 2
    },
    "cx": 1593.4096342276714,
@@ -9704,7 +9704,7 @@
    "name": "Host of Province_334",
    "faction": "Dunland",
    "men": 1840,
-   "at": "Province_296",
+   "at": "Province_372",
    "order": null,
    "units": [
     "dunlendings_huscarls",
@@ -10296,7 +10296,7 @@
    "name": "Host of Province_334",
    "faction": "Dunland",
    "men": 1980,
-   "at": "Province_423",
+   "at": "Province_400",
    "order": null,
    "units": [
     "dunlendings_hill_wardens",
@@ -10497,7 +10497,7 @@
    "name": "Host of Province_334",
    "faction": "Dunland",
    "men": 320,
-   "at": "Province_334",
+   "at": "Province_372",
    "order": null,
    "units": [
     "dunlendings_hill_wardens",
@@ -10536,6 +10536,55 @@
   }
  ],
  "log": [
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_334 moved Province_423 → Province_400",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_334 moved Province_296 → Province_372",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_334 moved Province_334 → Province_372",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Fishing Jetties at Province_389 reaches Level 3 — it now yields 150 castas each season.",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Dunland starts upgrading Fishing Jetties at Province_389 to Level 3 (1,650 castas)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Barracks at Province_334 reaches Level 3 — units through Tier 3 are now recruitable.",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Dunland starts upgrading Barracks at Province_334 to Level 3 (3,500 castas)",
+   "kind": "",
+   "detail": null
+  },
   {
    "t": 10,
    "d": "Summer · S.R. 1420 (T.A. 3020)",
@@ -33494,7 +33543,7 @@
   "Umbar",
   "Woodland Realm"
  ],
- "active": 3,
+ "active": 6,
  "wars": [
   "Goblins|Gondor",
   "Gondor|Rhurrim",
