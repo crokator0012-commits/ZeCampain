@@ -123,7 +123,7 @@
    "id": "Rhudaur",
    "name": "Rhudaur",
    "color": "#5F4B8B",
-   "treasury": 4838,
+   "treasury": 7838,
    "capital": "Province_432",
    "zeal": 10
   },
@@ -147,7 +147,7 @@
    "id": "Khazad-dum",
    "name": "Khazad-dum",
    "color": "#616161",
-   "treasury": 10919,
+   "treasury": 7919,
    "capital": "Province_442",
    "zeal": 10
   },
