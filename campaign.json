@@ -4785,7 +4785,7 @@
    "modern": "Province 397",
    "hex": "#9c7754",
    "playable": true,
-   "owner": "Dol Gul Dur",
+   "owner": "Lothlorien",
    "tier": 0,
    "terrain": "plains",
    "value": 250,
@@ -6003,12 +6003,10 @@
    },
    "availableBld": [
     "road",
-    "healing_herbs",
     "healing_herb_garden"
    ],
    "availableBldOwner": {
     "road": "Dol Gul Dur",
-    "healing_herbs": "Lothlorien",
     "healing_herb_garden": "Lothlorien"
    },
    "upg": null,
@@ -6973,12 +6971,12 @@
    "modern": "Province 342",
    "hex": "#572e2e",
    "playable": true,
-   "owner": "Dol Gul Dur",
-   "tier": 2,
+   "owner": "Woodland Realm",
+   "tier": 1,
    "terrain": "plains",
-   "value": 850,
+   "value": 500,
    "move": 2,
-   "garrison": 10000,
+   "garrison": 200,
    "bld": [
     "barracks"
    ],
@@ -10485,23 +10483,23 @@
   {
    "name": "Host of Province_334",
    "faction": "Dunland",
-   "men": 320,
+   "men": 380,
    "at": "Province_372",
    "order": null,
    "units": [
     "dunlendings_hill_wardens",
-    "drudain_aor_warlord_s_champions",
-    "drudain_aor_warlord_s_champions",
-    "drudain_aor_warlord_s_champions"
+    "drudain_aor_warlord_cavalry",
+    "drudain_aor_warlord_cavalry",
+    "drudain_aor_warlord_cavalry"
    ],
-   "upkeep": 2300,
+   "upkeep": 2412.5,
    "xp": [
     0,
     0,
     0,
     0
    ],
-   "_startCost": 3425
+   "_startCost": 4600
   },
   {
    "name": "Host of Province_392",
@@ -10525,6 +10523,41 @@
   }
  ],
  "log": [
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Healing Herbs is no longer available at Province_373.",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Lothlorien annexed Province_397 (from Dol Gul Dur)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Lothlorien occupied Province_397 (held by Dol Gul Dur)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Woodland Realm annexed Province_342 (from Dol Gul Dur)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Woodland Realm occupied Province_342 (held by Dol Gul Dur)",
+   "kind": "",
+   "detail": null
+  },
   {
    "t": 10,
    "d": "Summer · S.R. 1420 (T.A. 3020)",
