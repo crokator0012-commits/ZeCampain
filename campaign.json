@@ -187,7 +187,7 @@
    "id": "Ered Luin",
    "name": "Ered Luin",
    "color": "#5C6F7B",
-   "treasury": 9525,
+   "treasury": 75,
    "capital": "Province_390",
    "zeal": 10
   },
@@ -3549,7 +3549,7 @@
     "Province_414",
     "Province_444"
    ],
-   "displayName": "Mahud",
+   "displayName": "Far Harad",
    "bldLevel": {
     "exotic_animal_pen": 1,
     "barracks": 1
@@ -3741,7 +3741,7 @@
    "upg": null,
    "buildQueue": [],
    "raid": null,
-   "displayName": "Goy Slop Town"
+   "displayName": "EastFold"
   },
   {
    "id": "Province_13",
@@ -7177,7 +7177,7 @@
     "Province_346",
     "Province_376"
    ],
-   "displayName": "Helms Jizz",
+   "displayName": "Helms Deep",
    "bldLevel": {
     "gem_mine": 2,
     "barracks": 2
@@ -8175,7 +8175,7 @@
     "Province_462",
     "Province_463"
    ],
-   "displayName": "East Harad",
+   "displayName": "far harad",
    "bldLevel": {
     "copper_mine": 1
    },
@@ -9573,7 +9573,7 @@
   {
    "name": "Host of Province_390",
    "faction": "Ered Luin",
-   "men": 1120,
+   "men": 2200,
    "at": "Province_419",
    "order": null,
    "units": [
@@ -9585,7 +9585,16 @@
     "ered_luin_s_broadbeam_axe_warriors",
     "ered_luin_aor_s_bridge_wardens",
     "ered_luin_mercs_mercs_s_noldorian_borderguards",
-    "ered_luin_s_firebeard_hammers"
+    "ered_luin_s_firebeard_hammers",
+    "ered_luin_s_firebeard_hammers",
+    "ered_luin_s_fire_beard_crossbows",
+    "ered_luin_s_broad_beamshielders",
+    "ered_luin_s_broad_beamshielders",
+    "ered_luin_s_broad_beamshielders",
+    "ered_luin_s_broadbeam_axe_warriors",
+    "ered_luin_s_broadbeam_axe_warriors",
+    "ered_luin_s_broadbeam_axe_warriors",
+    "ered_luin_s_broadbeam_axe_warriors"
    ],
    "xp": [
     3,
@@ -9596,9 +9605,18 @@
     2,
     2,
     2,
-    3
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
    ],
-   "upkeep": 4450,
+   "upkeep": 9175,
    "_startCost": 10975
   },
   {
@@ -10838,6 +10856,34 @@
   }
  ],
  "log": [
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Ered Luin ends its turn — Anduin Vale to move.",
+   "kind": "turn",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_419 merges into Host of Province_390 at Province_419 (9 regiments)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Ered Luin mustered Host of Province_419 at Province_419 (9 regiments · 9,450 castas)",
+   "kind": "battle",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Ered Luin grew tired of waiting on Anduin Vale and skips ahead — Anduin Vale keeps its turn for later this round.",
+   "kind": "turn",
+   "detail": null
+  },
   {
    "t": 11,
    "d": "Autumn · S.R. 1420 (T.A. 3020)",
@@ -199595,7 +199641,8 @@
  ],
  "moved": [
   "Dorvinion",
-  "Khazad-dum"
+  "Khazad-dum",
+  "Ered Luin"
  ],
  "pendingReview": false
 }
