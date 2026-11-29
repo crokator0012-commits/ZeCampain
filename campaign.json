@@ -19,7 +19,7 @@
    "id": "Dorvinion",
    "name": "Dorwinion",
    "color": "#7B1FA2",
-   "treasury": 6241,
+   "treasury": 1091,
    "capital": "Province_22",
    "zeal": 10
   },
@@ -984,7 +984,7 @@
    ],
    "displayName": "dorwinion plains",
    "bldLevel": {
-    "grain_farm": 2
+    "grain_farm": 3
    },
    "cx": 2810.4608000990834,
    "cy": 1048.686896210057,
@@ -1384,7 +1384,8 @@
    "move": 2,
    "garrison": 10000,
    "bld": [
-    "barracks"
+    "barracks",
+    "grain_farm"
    ],
    "adj": [
     "Province_327",
@@ -1403,27 +1404,22 @@
    ],
    "displayName": "balcoth",
    "bldLevel": {
-    "barracks": 2
+    "barracks": 3,
+    "grain_farm": 2
    },
    "cx": 2620.0028541462493,
    "cy": 1120.7006757105278,
    "siege": null,
    "occ": null,
    "bldOwner": {},
-   "availableBld": [],
-   "availableBldOwner": {},
-   "upg": null,
-   "buildQueue": [
-    {
-     "key": "barracks",
-     "kind": "barracksUpgrade",
-     "toLevel": 3,
-     "payer": "Dorvinion",
-     "cost": 3500,
-     "startedTurn": 9,
-     "startedDate": "Spring 1420"
-    }
+   "availableBld": [
+    "grain_farm"
    ],
+   "availableBldOwner": {
+    "grain_farm": "Dorvinion"
+   },
+   "upg": null,
+   "buildQueue": [],
    "raid": null
   },
   {
@@ -3690,7 +3686,7 @@
     "Province_72"
    ],
    "bldLevel": {
-    "grain_farm": 2
+    "grain_farm": 4
    },
    "cx": 2551.999320164671,
    "cy": 947.4563205801262,
@@ -3704,17 +3700,7 @@
     "grain_farm": "Rachrohir"
    },
    "upg": null,
-   "buildQueue": [
-    {
-     "key": "grain_farm",
-     "kind": "tradeUpgrade",
-     "toLevel": 3,
-     "payer": "Dorvinion",
-     "cost": 1500,
-     "startedTurn": 9,
-     "startedDate": "Spring 1420"
-    }
-   ],
+   "buildQueue": [],
    "raid": null
   },
   {
@@ -9929,7 +9915,7 @@
    "name": "Host of Province_22",
    "faction": "Dorvinion",
    "men": 1320,
-   "at": "Province_428",
+   "at": "Province_455_split_1",
    "order": null,
    "units": [
     "dorwinion_vineland_guards",
@@ -10181,7 +10167,7 @@
    "name": "Host of Province_22",
    "faction": "Dorvinion",
    "men": 920,
-   "at": "Province_428",
+   "at": "Province_455_split_1",
    "order": null,
    "units": [
     "dorwinion_mercs_merchant_escorts",
@@ -10480,6 +10466,104 @@
   }
  ],
  "log": [
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Grain Farm at Province_428 reaches Level 2 — it now yields 100 castas each season.",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Dorvinion starts upgrading Grain Farm at Province_428 to Level 2 (900 castas)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Grain Farm completed at Province_428.",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Dorvinion starts construction: Grain Farm at Province_428 (500 castas)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Dorvinion may construct Grain Farm at Province_428.",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Grain Farm at Province_376 reaches Level 4 — it now yields 225 castas each season.",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Grain Farm at Province_437 reaches Level 3 — it now yields 150 castas each season.",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Dorvinion starts upgrading Grain Farm at Province_376 to Level 4 (2,250 castas)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Dorvinion starts upgrading Grain Farm at Province_437 to Level 3 (1,500 castas)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Grain Farm at Province_376 reaches Level 3 — it now yields 150 castas each season.",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Barracks at Province_428 reaches Level 3 — units through Tier 3 are now recruitable.",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_22 moved Province_428 → Province_455_split_1",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_22 moved Province_450 → Province_455_split_1",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 10,
+   "d": "Summer · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_22 moved Province_428 → Province_450",
+   "kind": "",
+   "detail": null
+  },
   {
    "t": 10,
    "d": "Summer · S.R. 1420 (T.A. 3020)",
