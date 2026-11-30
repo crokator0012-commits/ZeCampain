@@ -219,7 +219,7 @@
    "id": "Anduin Vale",
    "name": "Anduin Vale",
    "color": "#2E86AB",
-   "treasury": 7311,
+   "treasury": 311,
    "capital": "Province_23",
    "zeal": 10
   },
@@ -3280,7 +3280,13 @@
     "barracks": "Anduin Vale",
     "grain_farm": "Anduin Vale"
    },
-   "upg": null,
+   "upg": {
+    "to": 3,
+    "payer": "Anduin Vale",
+    "startedTurn": 11,
+    "startedDate": "Autumn 1420",
+    "cost": 7000
+   },
    "buildQueue": [
     {
      "key": "barracks",
@@ -3549,7 +3555,7 @@
     "Province_414",
     "Province_444"
    ],
-   "displayName": "Far Harad",
+   "displayName": "Mahud",
    "bldLevel": {
     "exotic_animal_pen": 1,
     "barracks": 1
@@ -8165,7 +8171,7 @@
     "Province_462",
     "Province_463"
    ],
-   "displayName": "far harad",
+   "displayName": "East Harad",
    "bldLevel": {
     "copper_mine": 1
    },
@@ -10826,6 +10832,34 @@
   }
  ],
  "log": [
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Anduin Vale ends its turn — Dale to move.",
+   "kind": "turn",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Anduin Vale starts construction: Province_208 → fortified city (large) (7,000 castas)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Province_29: construction declined — Anduin Vale refunded 4,000 castas.",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Anduin Vale starts construction: Province_29 → fortified city (small) (4,000 castas)",
+   "kind": "",
+   "detail": null
+  },
   {
    "t": 11,
    "d": "Autumn · S.R. 1420 (T.A. 3020)",
@@ -35037,7 +35071,7 @@
   "Umbar",
   "Woodland Realm"
  ],
- "active": 0,
+ "active": 1,
  "wars": [
   "Goblins|Gondor",
   "Gondor|Rhurrim",
@@ -199712,7 +199746,8 @@
   "Khazad-dum",
   "Ered Luin",
   "Woodland Realm",
-  "Lostladen Tribes"
+  "Lostladen Tribes",
+  "Anduin Vale"
  ],
  "pendingReview": false
 }
