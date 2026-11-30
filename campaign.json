@@ -3427,7 +3427,9 @@
    "cx": 1105.7781130497133,
    "cy": 1089.4826272705545,
    "siege": null,
-   "occ": null,
+   "occ": {
+    "by": "Rhudaur"
+   },
    "bldOwner": {},
    "availableBld": [
     "grain_farm"
@@ -10830,6 +10832,13 @@
   }
  ],
  "log": [
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Rhudaur occupied Province_411 (held by Lindon)",
+   "kind": "",
+   "detail": null
+  },
   {
    "t": 11,
    "d": "Autumn · S.R. 1420 (T.A. 3020)",
