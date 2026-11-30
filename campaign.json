@@ -203,8 +203,8 @@
    "id": "Dol Gul Dur",
    "name": "Dol Gul Dur",
    "color": "#3A0E20",
-   "treasury": 2584,
-   "capital": "Province_454",
+   "treasury": 77776784,
+   "capital": null,
    "zeal": 10
   },
   {
@@ -1749,7 +1749,7 @@
    "modern": "Province 412",
    "hex": "#b3c2c1",
    "playable": true,
-   "owner": "Goblins",
+   "owner": "Dol Gul Dur",
    "tier": 0,
    "terrain": "plains",
    "value": 250,
@@ -3747,7 +3747,7 @@
    "upg": null,
    "buildQueue": [],
    "raid": null,
-   "displayName": "EastFold"
+   "displayName": "Goy Slop Town"
   },
   {
    "id": "Province_13",
@@ -4418,12 +4418,12 @@
    "modern": "Province 454",
    "hex": "#facd60",
    "playable": true,
-   "owner": "Dol Gul Dur",
-   "tier": 4,
+   "owner": "Lothlorien",
+   "tier": 3,
    "terrain": "plains",
-   "value": 1900,
+   "value": 1300,
    "move": 2,
-   "garrison": 15000,
+   "garrison": 1200,
    "bld": [
     "barracks"
    ],
@@ -4725,12 +4725,12 @@
    "modern": "Province 407",
    "hex": "#adaa54",
    "playable": true,
-   "owner": "Dol Gul Dur",
-   "tier": 1,
+   "owner": "Lothlorien",
+   "tier": 0,
    "terrain": "plains",
-   "value": 500,
+   "value": 250,
    "move": 2,
-   "garrison": 7500,
+   "garrison": 50,
    "bld": [
     "sheep_pen"
    ],
@@ -5901,7 +5901,7 @@
    "modern": "Province 373",
    "hex": "#6e543b",
    "playable": true,
-   "owner": "Lothlorien",
+   "owner": "Woodland Realm",
    "tier": 1,
    "terrain": "plains",
    "value": 500,
@@ -7183,7 +7183,7 @@
     "Province_346",
     "Province_376"
    ],
-   "displayName": "Helms Deep",
+   "displayName": "Helms Jizz",
    "bldLevel": {
     "gem_mine": 2,
     "barracks": 2
@@ -10308,23 +10308,6 @@
    "_startCost": 6175
   },
   {
-   "name": "Host of Province_454",
-   "faction": "Dol Gul Dur",
-   "men": 180,
-   "at": "Province_454",
-   "order": null,
-   "units": [
-    "dol_gul_dur_nazgul",
-    "dol_gul_dur_aor_undeads"
-   ],
-   "xp": [
-    0,
-    0
-   ],
-   "upkeep": 1087.5,
-   "_startCost": 1750
-  },
-  {
    "name": "Host of Province_361",
    "faction": "Umbar",
    "men": 420,
@@ -10829,9 +10812,101 @@
     0
    ],
    "upkeep": 750
+  },
+  {
+   "name": "Host of Province_412",
+   "faction": "Dol Gul Dur",
+   "men": 60,
+   "at": "Province_436",
+   "order": null,
+   "units": [
+    "dol_gul_dur_khamul"
+   ],
+   "upkeep": 737.5,
+   "xp": [
+    0
+   ],
+   "_startCost": 0
   }
  ],
  "log": [
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_412 moved Province_412 → Province_436",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Dol Gul Dur raised a host at Province_412",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Dol Gul Dur annexed Province_412 (from Goblins)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Dol Gul Dur occupied Province_412 (held by Goblins)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Woodland Realm annexed Province_373 (from Lothlorien)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Woodland Realm occupied Province_373 (held by Lothlorien)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Dol Gul Dur's capital falls — Province_454 is lost.",
+   "kind": "battle",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Lothlorien annexed Province_454 (from Dol Gul Dur)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Lothlorien occupied Province_454 (held by Dol Gul Dur)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Lothlorien annexed Province_407 (from Dol Gul Dur)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Lothlorien occupied Province_407 (held by Dol Gul Dur)",
+   "kind": "",
+   "detail": null
+  },
   {
    "t": 11,
    "d": "Autumn · S.R. 1420 (T.A. 3020)",
