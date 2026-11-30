@@ -139,7 +139,7 @@
    "id": "Lostladen Tribes",
    "name": "Lostladen Tribes",
    "color": "#D46A16",
-   "treasury": 7942,
+   "treasury": 292,
    "capital": "Province_359",
    "zeal": 10
   },
@@ -3549,7 +3549,7 @@
     "Province_414",
     "Province_444"
    ],
-   "displayName": "Mahud",
+   "displayName": "Far Harad",
    "bldLevel": {
     "exotic_animal_pen": 1,
     "barracks": 1
@@ -3741,7 +3741,7 @@
    "upg": null,
    "buildQueue": [],
    "raid": null,
-   "displayName": "Goy Slop Town"
+   "displayName": "EastFold"
   },
   {
    "id": "Province_13",
@@ -7177,7 +7177,7 @@
     "Province_346",
     "Province_376"
    ],
-   "displayName": "Helms Jizz",
+   "displayName": "Helms Deep",
    "bldLevel": {
     "gem_mine": 2,
     "barracks": 2
@@ -7231,7 +7231,7 @@
    ],
    "displayName": "Near Harad",
    "bldLevel": {
-    "sheep_pen": 4
+    "sheep_pen": 5
    },
    "cx": 2488.565657694261,
    "cy": 2391.0772676485526,
@@ -7245,17 +7245,7 @@
     "sheep_pen": "Lostladen Tribes"
    },
    "upg": null,
-   "buildQueue": [
-    {
-     "key": "sheep_pen",
-     "kind": "tradeUpgrade",
-     "toLevel": 5,
-     "payer": "Lostladen Tribes",
-     "cost": 3500,
-     "startedTurn": 10,
-     "startedDate": "Summer 1420"
-    }
-   ],
+   "buildQueue": [],
    "raid": null
   },
   {
@@ -8175,7 +8165,7 @@
     "Province_462",
     "Province_463"
    ],
-   "displayName": "East Harad",
+   "displayName": "far harad",
    "bldLevel": {
     "copper_mine": 1
    },
@@ -9323,7 +9313,7 @@
   {
    "name": "Host of Province_359",
    "faction": "Lostladen Tribes",
-   "men": 1760,
+   "men": 2400,
    "at": "Province_5",
    "order": null,
    "units": [
@@ -9340,7 +9330,13 @@
     "lostladen_tribes_aor_far_harad_mutants",
     "lostladen_tribes_aor_mahud_clubmen",
     "lostladen_tribes_aor_mahud_spearmen",
-    "lostladen_tribes_desert_spearmen"
+    "lostladen_tribes_desert_spearmen",
+    "lostladen_tribes_camel_riders",
+    "lostladen_tribes_camel_riders",
+    "lostladen_tribes_haradrim_lancers",
+    "lostladen_tribes_serpent_warroirs",
+    "lostladen_tribes_aor_umbar_userpers",
+    "lostladen_tribes_aor_umbar_userpers"
    ],
    "xp": [
     0,
@@ -9356,9 +9352,15 @@
     0,
     0,
     0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
     0
    ],
-   "upkeep": 5225,
+   "upkeep": 8300,
    "_startCost": 14300
   },
   {
@@ -10807,9 +10809,65 @@
    ],
    "upkeep": 3937.5,
    "_startCost": 6375
+  },
+  {
+   "name": "Host of Province_5",
+   "faction": "Lostladen Tribes",
+   "men": 120,
+   "at": "Province_5",
+   "order": null,
+   "units": [
+    "lostladen_tribes_serpent_gaurds"
+   ],
+   "xp": [
+    0
+   ],
+   "upkeep": 750
   }
  ],
  "log": [
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Lostladen Tribes ends its turn — Anduin Vale to move.",
+   "kind": "turn",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Sheep Pen at Province_462 reaches Level 5 — it now yields 325 castas each season.",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Lostladen Tribes mustered Host of Province_5 at Province_5 (1 regiments · 1,500 castas)",
+   "kind": "battle",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Lostladen Tribes reinforced Host of Province_359 at Province_5 (+3 regiments · 3,075 castas)",
+   "kind": "battle",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Lostladen Tribes reinforced Host of Province_359 at Province_5 (+3 regiments · 3,075 castas)",
+   "kind": "battle",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Lostladen Tribes grew tired of waiting on Anduin Vale and skips ahead — Anduin Vale keeps its turn for later this round.",
+   "kind": "turn",
+   "detail": null
+  },
   {
    "t": 11,
    "d": "Autumn · S.R. 1420 (T.A. 3020)",
@@ -199653,7 +199711,8 @@
   "Dorvinion",
   "Khazad-dum",
   "Ered Luin",
-  "Woodland Realm"
+  "Woodland Realm",
+  "Lostladen Tribes"
  ],
  "pendingReview": false
 }
