@@ -5903,7 +5903,7 @@
    "modern": "Province 373",
    "hex": "#6e543b",
    "playable": true,
-   "owner": "Woodland Realm",
+   "owner": "Lothlorien",
    "tier": 1,
    "terrain": "plains",
    "value": 500,
@@ -10832,6 +10832,20 @@
   }
  ],
  "log": [
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Lothlorien annexed Province_373 (from Woodland Realm)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Lothlorien occupied Province_373 (held by Woodland Realm)",
+   "kind": "",
+   "detail": null
+  },
   {
    "t": 11,
    "d": "Autumn · S.R. 1420 (T.A. 3020)",
