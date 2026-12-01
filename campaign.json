@@ -391,7 +391,7 @@
    ],
    "displayName": "Arnand GUin",
    "bldLevel": {
-    "grain_farm": 3
+    "grain_farm": 4
    },
    "cx": 2877.627415390433,
    "cy": 924.3329930043486,
@@ -726,7 +726,7 @@
    ],
    "displayName": "southern rovanion",
    "bldLevel": {
-    "timber_yard": 3
+    "timber_yard": 4
    },
    "cx": 2544.151796778191,
    "cy": 831.0951311441553,
@@ -1015,7 +1015,7 @@
    ],
    "displayName": "eastern Rovanion",
    "bldLevel": {
-    "sheep_pen": 3
+    "sheep_pen": 4
    },
    "cx": 2747.3421292498406,
    "cy": 784.4804028803209,
@@ -1395,7 +1395,7 @@
    "displayName": "balcoth",
    "bldLevel": {
     "barracks": 3,
-    "grain_farm": 3
+    "grain_farm": 4
    },
    "cx": 2620.0028541462493,
    "cy": 1120.7006757105278,
@@ -8959,7 +8959,7 @@
    ],
    "displayName": "northern Rhovanion",
    "bldLevel": {
-    "goat_pen": 3,
+    "goat_pen": 4,
     "barracks": 3
    },
    "cx": 2534.471342997909,
@@ -10832,6 +10832,90 @@
   }
  ],
  "log": [
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Goat Pen at Province_455_split_1 reaches Level 4 — it now yields 225 castas each season.",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Dorvinion starts upgrading Goat Pen at Province_455_split_1 to Level 4 (2,250 castas)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Sheep Pen at Province_398 reaches Level 4 — it now yields 225 castas each season.",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Dorvinion starts upgrading Sheep Pen at Province_398 to Level 4 (2,250 castas)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Timber Yard at Province_450 reaches Level 4 — it now yields 175 castas each season.",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Dorvinion starts upgrading Timber Yard at Province_450 to Level 4 (2,200 castas)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Grain Farm at Province_424 reaches Level 4 — it now yields 225 castas each season.",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Dorvinion starts upgrading Grain Farm at Province_424 to Level 4 (2,250 castas)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_412 moved Province_437 → Province_396",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Grain Farm at Province_428 reaches Level 4 — it now yields 225 castas each season.",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Dorvinion starts upgrading Grain Farm at Province_428 to Level 4 (2,250 castas)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_412 moved Province_396 → Province_437",
+   "kind": "",
+   "detail": null
+  },
   {
    "t": 11,
    "d": "Autumn · S.R. 1420 (T.A. 3020)",
