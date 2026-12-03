@@ -67,7 +67,7 @@
    "id": "Lothlorien",
    "name": "Lothlorien",
    "color": "#C9A227",
-   "treasury": 3341,
+   "treasury": 1041,
    "capital": "Province_16",
    "zeal": 10
   },
@@ -3557,7 +3557,7 @@
     "Province_414",
     "Province_444"
    ],
-   "displayName": "Mahud",
+   "displayName": "Far Harad",
    "bldLevel": {
     "exotic_animal_pen": 1,
     "barracks": 1
@@ -8183,7 +8183,7 @@
     "Province_462",
     "Province_463"
    ],
-   "displayName": "East Harad",
+   "displayName": "far harad",
    "bldLevel": {
     "copper_mine": 1
    },
@@ -9384,7 +9384,7 @@
   {
    "name": "Host of Province_16",
    "faction": "Lothlorien",
-   "men": 1280,
+   "men": 1520,
    "at": "Province_397",
    "order": null,
    "units": [
@@ -9398,7 +9398,9 @@
     "lothlorien_lorien_sentries",
     "lothlorien_lorien_sentries",
     "lothlorien_lorien_sentries",
-    "lothlorien_galadhon_archers"
+    "lothlorien_galadhon_archers",
+    "lothlorien_galadrim_sword_warroirs",
+    "lothlorien_galadrim_sword_warroirs"
    ],
    "xp": [
     2,
@@ -9411,9 +9413,11 @@
     0,
     0,
     0,
+    0,
+    0,
     0
    ],
-   "upkeep": 5350,
+   "upkeep": 6500,
    "_startCost": 14825,
    "fort": false
   },
@@ -10871,6 +10875,41 @@
   }
  ],
  "log": [
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Lothlorien ends its turn — Dale to move.",
+   "kind": "turn",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_454 merges into Host of Province_16 at Province_397 (2 regiments)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_454 moved Province_454 → Province_397",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Lothlorien mustered Host of Province_454 at Province_454 (2 regiments · 2,300 castas)",
+   "kind": "battle",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Lothlorien grew tired of waiting on Dale and skips ahead — Dale keeps its turn for later this round.",
+   "kind": "turn",
+   "detail": null
+  },
   {
    "t": 11,
    "d": "Autumn · S.R. 1420 (T.A. 3020)",
@@ -200090,7 +200129,8 @@
   "Anduin Vale",
   "Rhudaur",
   "Isengard",
-  "Iron Hills"
+  "Iron Hills",
+  "Lothlorien"
  ],
  "pendingReview": false
 }
