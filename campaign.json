@@ -155,7 +155,7 @@
    "id": "Isengard",
    "name": "Isengard",
    "color": "#363B35",
-   "treasury": 2517,
+   "treasury": 6142,
    "capital": "Province_400",
    "zeal": 10
   },
@@ -9960,19 +9960,17 @@
   {
    "name": "Host of Province_400",
    "faction": "Isengard",
-   "men": 2360,
+   "men": 1760,
    "at": "Province_400",
    "order": null,
    "units": [
     "isengard_uruk_hai_archers",
     "isengard_half_orc_axes",
     "isengard_mog",
-    "isengard_uruk_hai_raiders",
     "isengard_uruk_hai_archers",
     "isengard_half_orc_axes",
     "isengard_half_orc_spears",
     "isengard_half_orc_spears",
-    "isengard_uruk_hai_raiders",
     "isengard_uruk_hai_archers",
     "isengard_half_orc_axes",
     "isengard_wargs_of_isengrad",
@@ -9980,10 +9978,7 @@
     "isengard_uruk_hai_archers",
     "isengard_half_orc_spears",
     "isengard_half_orc_spears",
-    "isengard_wargs_of_isengrad",
-    "isengard_uruk_hai_raiders",
-    "isengard_uruk_hai_raiders",
-    "isengard_uruk_hai_raiders"
+    "isengard_wargs_of_isengrad"
    ],
    "xp": [
     2,
@@ -10000,14 +9995,9 @@
     2,
     2,
     2,
-    2,
-    2,
-    2,
-    2,
-    2,
     2
    ],
-   "upkeep": 7625,
+   "upkeep": 5812.5,
    "_startCost": 11475
   },
   {
@@ -10867,6 +10857,55 @@
   }
  ],
  "log": [
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Isengard ends its turn — Dale to move.",
+   "kind": "turn",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_400 disbands Uruk-Hai Raiders at Province_400 — 725g returned to the treasury",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_400 disbands Uruk-Hai Raiders at Province_400 — 725g returned to the treasury",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_400 disbands Uruk-Hai Raiders at Province_400 — 725g returned to the treasury",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_400 disbands Uruk-Hai Raiders at Province_400 — 725g returned to the treasury",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_400 disbands Uruk-Hai Raiders at Province_400 — 725g returned to the treasury",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Isengard grew tired of waiting on Dale and skips ahead — Dale keeps its turn for later this round.",
+   "kind": "turn",
+   "detail": null
+  },
   {
    "t": 11,
    "d": "Autumn · S.R. 1420 (T.A. 3020)",
@@ -199993,7 +200032,8 @@
   "Woodland Realm",
   "Lostladen Tribes",
   "Anduin Vale",
-  "Rhudaur"
+  "Rhudaur",
+  "Isengard"
  ],
  "pendingReview": false
 }
