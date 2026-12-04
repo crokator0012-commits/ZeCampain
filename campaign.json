@@ -91,7 +91,7 @@
    "id": "Rohan",
    "name": "Rohan",
    "color": "#C3A24A",
-   "treasury": 5714,
+   "treasury": 214,
    "capital": "Province_260",
    "zeal": 10
   },
@@ -7155,7 +7155,7 @@
     "Province_438",
     "Province_72"
    ],
-   "displayName": "Akha Hills",
+   "displayName": "Akah Hills",
    "bldLevel": {
     "copper_mine": 4
    },
@@ -7982,7 +7982,17 @@
     "horse_stables": "Rohan"
    },
    "upg": null,
-   "buildQueue": [],
+   "buildQueue": [
+    {
+     "key": "barracks",
+     "kind": "barracksUpgrade",
+     "toLevel": 4,
+     "payer": "Rohan",
+     "cost": 5500,
+     "startedTurn": 11,
+     "startedDate": "Autumn 1420"
+    }
+   ],
    "raid": null
   },
   {
@@ -9086,8 +9096,8 @@
   {
    "name": "Host of Province_127",
    "faction": "Rohan",
-   "men": 1300,
-   "at": "Province_27",
+   "men": 1780,
+   "at": "Province_400",
    "order": null,
    "units": [
     "rohan_prince_theodred",
@@ -9101,7 +9111,11 @@
     "rohan_sword_theigns",
     "rohan_sword_theigns",
     "rohan_yeomen_of_the_mark",
-    "rohan_yeomen_of_the_mark"
+    "rohan_yeomen_of_the_mark",
+    "rohan_eorling_retainers",
+    "rohan_eorling_retainers",
+    "rohan_eorling_retainers",
+    "rohan_eorling_retainers"
    ],
    "xp": [
     1,
@@ -9115,16 +9129,20 @@
     2,
     2,
     0,
+    0,
+    0,
+    0,
+    0,
     0
    ],
-   "upkeep": 5612.5,
+   "upkeep": 7612.5,
    "_startCost": 11575
   },
   {
    "name": "Host of Province_44",
    "faction": "Rohan",
    "men": 1220,
-   "at": "Province_27",
+   "at": "Province_400",
    "order": null,
    "units": [
     "rohan_aor_eored_of_the_east_fold",
@@ -10370,14 +10388,10 @@
   {
    "name": "Host of Province_260",
    "faction": "Rohan",
-   "men": 2220,
-   "at": "Province_127",
+   "men": 1740,
+   "at": "Province_400",
    "order": null,
    "units": [
-    "rohan_eorling_retainers",
-    "rohan_eorling_retainers",
-    "rohan_eorling_retainers",
-    "rohan_eorling_retainers",
     "rohan_eorling_retainers",
     "rohan_eorling_retainers",
     "rohan_eorling_retainers",
@@ -10409,13 +10423,9 @@
     0,
     0,
     0,
-    0,
-    0,
-    0,
-    0,
     0
    ],
-   "upkeep": 9775,
+   "upkeep": 7775,
    "_startCost": 14000
   },
   {
@@ -10881,6 +10891,83 @@
   }
  ],
  "log": [
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Rohan ends its turn — Dale to move.",
+   "kind": "turn",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Rohan starts upgrading Barracks at Province_260 to Level 4 (5 500 castas)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_260 moved Province_27 → Province_400",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_127 moved Province_27 → Province_400",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_44 moved Province_27 → Province_400",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Eorling Retainers transfers from Host of Province_260 to Host of Province_127 at Province_27",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Eorling Retainers transfers from Host of Province_260 to Host of Province_127 at Province_27",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Eorling Retainers transfers from Host of Province_260 to Host of Province_127 at Province_27",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Eorling Retainers transfers from Host of Province_260 to Host of Province_127 at Province_27",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_260 moved Province_127 → Province_27",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Rohan grew tired of waiting on Dale and skips ahead — Dale keeps its turn for later this round.",
+   "kind": "turn",
+   "detail": null
+  },
   {
    "t": 11,
    "d": "Autumn · S.R. 1420 (T.A. 3020)",
@@ -200333,7 +200420,8 @@
   "Isengard",
   "Iron Hills",
   "Lothlorien",
-  "Dunland"
+  "Dunland",
+  "Rohan"
  ],
  "pendingReview": false
 }
