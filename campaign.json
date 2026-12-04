@@ -27,7 +27,7 @@
    "id": "Dunland",
    "name": "Dunland",
    "color": "#6D4C41",
-   "treasury": 3951,
+   "treasury": 301,
    "capital": "Province_334",
    "zeal": 8
   },
@@ -9630,7 +9630,7 @@
   {
    "name": "Host of Province_334",
    "faction": "Dunland",
-   "men": 1840,
+   "men": 2020,
    "at": "Province_372",
    "order": null,
    "units": [
@@ -9638,18 +9638,20 @@
     "dunlendings_bloodsworn",
     "dunlendings_tribal_warroirs",
     "dunlendings_tribal_spearmen",
-    "dunlendings_dunlending_slingers",
-    "dunlendings_dunlending_slingers",
-    "dunlendings_dunleding_hunters",
-    "dunlendings_dunleding_hunters",
     "southern_endwaith_elder_riders",
-    "northern_endwaith_mercs_orthanc_servants",
-    "southern_endwaith_elder_spears",
     "dunlendings_bloodsworn",
     "dunlendings_bloodsworn",
     "dunlendings_tribal_spearmen",
     "drudain_aor_warlord_s_champions",
-    "drudain_aor_warlord_cavalry"
+    "drudain_aor_warlord_cavalry",
+    "dunlendings_archer_heerbann",
+    "dunlendings_archer_heerbann",
+    "dunlendings_archer_heerbann",
+    "dunlendings_archer_heerbann",
+    "drudain_aor_warlord_cavalry",
+    "dunlendings_tribal_warroirs",
+    "dunlendings_tribal_warroirs",
+    "drudain_aor_warlord_s_pillagers"
    ],
    "xp": [
     2,
@@ -9658,9 +9660,11 @@
     0,
     1,
     0,
-    1,
     0,
-    1,
+    0,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -9669,7 +9673,7 @@
     0,
     0
    ],
-   "upkeep": 6712.5,
+   "upkeep": 7975,
    "_startCost": 13425
   },
   {
@@ -10228,11 +10232,10 @@
   {
    "name": "Host of Province_334",
    "faction": "Dunland",
-   "men": 1980,
-   "at": "Province_400",
+   "men": 2080,
+   "at": "Province_334",
    "order": null,
    "units": [
-    "dunlendings_hill_wardens",
     "dunlendings_bloodsworn",
     "dunlendings_bloodsworn",
     "southern_endwaith_elder_riders",
@@ -10244,14 +10247,17 @@
     "southern_endwaith_elder_riders",
     "drudain_aor_warlord_cavalry",
     "drudain_aor_warlord_cavalry",
-    "drudain_aor_warlord_s_crossbows",
-    "drudain_aor_warlord_s_crossbows",
     "dunlendings_tribal_warroirs",
     "dunlendings_tribal_warroirs",
-    "dunlendings_tribal_warroirs"
+    "dunlendings_tribal_warroirs",
+    "dunlendings_archer_heerbann",
+    "dunlendings_archer_heerbann",
+    "dunlendings_archer_heerbann",
+    "dunlendings_archer_heerbann"
    ],
-   "upkeep": 6862.5,
+   "upkeep": 7425,
    "xp": [
+    0,
     0,
     0,
     0,
@@ -10875,6 +10881,202 @@
   }
  ],
  "log": [
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Dunland ends its turn — Dale to move.",
+   "kind": "turn",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_334 moved Province_334 → Province_372",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_334 merges into Host of Province_334 at Province_334 (3 regiments)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_334 moved Province_372 → Province_334",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Dunland mustered Host of Province_334 at Province_334 (3 regiments · 2,075 castas)",
+   "kind": "battle",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_334 moved Province_334 → Province_372",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_334 moved Province_372 → Province_334",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_334 moved Province_334 → Province_372",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_334 moved Province_372 → Province_334",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_334 moved Province_334 → Province_372",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_334 disbands Orthanc Servants at Province_334 — 1,000g returned to the treasury",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_334 merges into Host of Province_334 at Province_334 (5 regiments)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_334 moved Province_372 → Province_334",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Dunland mustered Host of Province_334 at Province_334 (5 regiments · 4,950 castas)",
+   "kind": "battle",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_334 moved Province_334 → Province_372",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_334 moved Province_372 → Province_334",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_334 disbands Dunlending Slingers at Province_372 — 775g returned to the treasury",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_334 disbands Dunlending Slingers at Province_372 — 775g returned to the treasury",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_334 disbands Dunlending Hunters at Province_372 — 625g returned to the treasury",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_334 disbands Dunlending Hunters at Province_372 — 625g returned to the treasury",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_334 disbands Elder Spears at Province_372 — 700g returned to the treasury",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_334 merges into Host of Province_334 at Province_334 (4 regiments)",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_334 disbands Warlord's Crossbows at Province_334 — 750g returned to the treasury",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_334 disbands Warlord's Crossbows at Province_334 — 750g returned to the treasury",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_334 disbands Hill Wardens at Province_334 — 1,075g returned to the treasury",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Host of Province_334 moved Province_400 → Province_334",
+   "kind": "",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Dunland mustered Host of Province_334 at Province_334 (4 regiments · 3,700 castas)",
+   "kind": "battle",
+   "detail": null
+  },
+  {
+   "t": 11,
+   "d": "Autumn · S.R. 1420 (T.A. 3020)",
+   "txt": "Dunland grew tired of waiting on Dale and skips ahead — Dale keeps its turn for later this round.",
+   "kind": "turn",
+   "detail": null
+  },
   {
    "t": 11,
    "d": "Autumn · S.R. 1420 (T.A. 3020)",
@@ -200130,7 +200332,8 @@
   "Rhudaur",
   "Isengard",
   "Iron Hills",
-  "Lothlorien"
+  "Lothlorien",
+  "Dunland"
  ],
  "pendingReview": false
 }
